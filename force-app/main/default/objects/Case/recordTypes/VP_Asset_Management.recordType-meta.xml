@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Asset_Management</fullName>
+    <active>true</active>
+    <businessProcess>Asset Management</businessProcess>
+    <compactLayoutAssignment>VP_Case_Compact_Layout</compactLayoutAssignment>
+    <label>Asset Management</label>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Complex functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructions not clear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User didn%27t attend training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Asset Management</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>VP_CaseResult__c</picklist>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resolved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unresolved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Void</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>VP_Has_open_closed_work_order__c</picklist>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>VP_ResolutionType__c</picklist>
+        <values>
+            <fullName>Avoidable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unavoidable</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>VP_SubType__c</picklist>
+        <values>
+            <fullName>Aerial Thermography</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual ESG Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Lease True-Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Community Solar Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Component Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corrective Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decommissioning Bond Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EIA 860 Annual Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EIA Ownership Change Notice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lease Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PTO Handoff</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Panel Cleaning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Preventative Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Tax Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SREC Registration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Assessment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Termination</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UCC Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vegetation Management</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__SubClause__c</fullName>
+    <businessStatus>DeprecateCandidate</businessStatus>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <label>Sub Clause (deprecated)</label>
+    <referenceTo>APXT_Redlining__Clause__c</referenceTo>
+    <relationshipLabel>Sub Clauses (deprecated)</relationshipLabel>
+    <relationshipName>Sub_Clause_Lookup</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

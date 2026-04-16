@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Get Files</fullName>
+                <default>false</default>
+                <label>Get Files</label>
+            </value>
+            <value>
+                <fullName>External Share</fullName>
+                <default>false</default>
+                <label>External Share</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

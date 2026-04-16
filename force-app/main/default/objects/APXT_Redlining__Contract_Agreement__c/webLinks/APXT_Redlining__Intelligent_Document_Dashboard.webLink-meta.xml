@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Intelligent_Document_Dashboard</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Intelligent Document Dashboard</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>{!URLFOR(&quot;/apex/apxt_redlining__contractIntelligenceDocumentDashboard&quot;, null, [id=APXT_Redlining__Contract_Agreement__c.Id])}</url>
+</WebLink>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_PVModuleManufacturer__c</fullName>
+    <label>PV Module Manufacturer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Astronergy</fullName>
+                <default>false</default>
+                <label>Astronergy</label>
+            </value>
+            <value>
+                <fullName>Boviet Solar</fullName>
+                <default>false</default>
+                <label>Boviet Solar</label>
+            </value>
+            <value>
+                <fullName>Canadian Solar</fullName>
+                <default>false</default>
+                <label>Canadian Solar</label>
+            </value>
+            <value>
+                <fullName>Heliene</fullName>
+                <default>false</default>
+                <label>Heliene</label>
+            </value>
+            <value>
+                <fullName>Hyperion Solar</fullName>
+                <default>false</default>
+                <label>Hyperion Solar</label>
+            </value>
+            <value>
+                <fullName>JA Solar</fullName>
+                <default>false</default>
+                <label>JA Solar</label>
+            </value>
+            <value>
+                <fullName>Longi Solar</fullName>
+                <default>false</default>
+                <label>Longi Solar</label>
+            </value>
+            <value>
+                <fullName>NE Solar</fullName>
+                <default>false</default>
+                <label>NE Solar</label>
+            </value>
+            <value>
+                <fullName>VSUN Solar</fullName>
+                <default>false</default>
+                <label>VSUN Solar</label>
+            </value>
+            <value>
+                <fullName>Znshine Solar</fullName>
+                <default>false</default>
+                <label>Znshine Solar</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

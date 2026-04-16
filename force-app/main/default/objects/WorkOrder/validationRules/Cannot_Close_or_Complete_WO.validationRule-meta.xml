@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Close_or_Complete_WO</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ! $Permission.ByPassVR,
+    ISCHANGED(Status),
+    OR(
+        ISPICKVAL(Status, &quot;Work Complete&quot;),
+        ISPICKVAL(Status, &quot;Closed&quot;)
+    ),
+    OR(
+        ISNULL(VP_ServiceProviderWorkPerformed__c),
+        ISPICKVAL(VP_WorkPerformedCategory__c, &quot;&quot;),
+        ISPICKVAL(VP_Cause__c, &quot;&quot;),
+        ISBLANK(VP_CompletedServiceDate__c),
+        ISBLANK(VP_ServiceProvider__c),
+        ISBLANK(VP_ServiceAcceptedDate__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Work Performed Category, Cause, Provider Work Performed, and Completed Date are required before a work order can be marked as Work Complete or Closed. Please ensure all required fields for prior statuses are completed before moving to the next status.</errorMessage>
+</ValidationRule>

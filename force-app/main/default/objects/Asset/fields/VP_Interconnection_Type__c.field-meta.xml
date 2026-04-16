@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Interconnection_Type__c</fullName>
+    <label>Interconnection Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BTM: Owner PPA</fullName>
+                <default>false</default>
+                <label>BTM: Owner PPA</label>
+            </value>
+            <value>
+                <fullName>BTM: Tenant PPA</fullName>
+                <default>false</default>
+                <label>BTM: Tenant PPA</label>
+            </value>
+            <value>
+                <fullName>FTM: Community Solar</fullName>
+                <default>false</default>
+                <label>FTM: Community Solar</label>
+            </value>
+            <value>
+                <fullName>FTM: Community Storage</fullName>
+                <default>false</default>
+                <label>FTM: Community Storage</label>
+            </value>
+            <value>
+                <fullName>FTM: Utility PPA</fullName>
+                <default>false</default>
+                <label>FTM: Utility PPA</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

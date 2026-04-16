@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__External_Share__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <inlineHelpText>Enable this option to grant users the ability to share files externally. When checked, users can share files or file links outside the organization via Email.</inlineHelpText>
+    <label>External Share</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

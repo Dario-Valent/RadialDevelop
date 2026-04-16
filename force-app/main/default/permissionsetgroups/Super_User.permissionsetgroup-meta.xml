@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Super User</label>
+    <permissionSets>Account_Full_Access</permissionSets>
+    <permissionSets>Account_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Account_Restricted_View_Access</permissionSets>
+    <permissionSets>Asset_Full_Access</permissionSets>
+    <permissionSets>Asset_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Asset_Restricted_View_Access</permissionSets>
+    <permissionSets>Case_EmailToCase_Full_Access</permissionSets>
+    <permissionSets>Case_Full_Access</permissionSets>
+    <permissionSets>Case_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Case_Restricted_View_Access</permissionSets>
+    <permissionSets>Contact_Full_Access</permissionSets>
+    <permissionSets>Contact_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Contact_Restricted_View_Access</permissionSets>
+    <permissionSets>Email_To_Case_Send_Email_Access</permissionSets>
+    <permissionSets>Field_Service_Full_Access</permissionSets>
+    <permissionSets>Field_Service_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Field_Service_Restricted_View_Access</permissionSets>
+    <permissionSets>Location_Full_Acccess</permissionSets>
+    <permissionSets>Location_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Location_Restricted_View_Access</permissionSets>
+    <permissionSets>Obligation_Full_Acccess</permissionSets>
+    <permissionSets>Obligation_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Obligation_Restricted_View_Access</permissionSets>
+    <permissionSets>Product_Full_Access</permissionSets>
+    <permissionSets>Product_Restricted_Edit_Access</permissionSets>
+    <permissionSets>Product_Restricted_View_Access</permissionSets>
+    <permissionSets>Reports_Edit_Access</permissionSets>
+    <permissionSets>XFILES__XfilesPro_Admin</permissionSets>
+    <permissionSets>XfilesPro_Custom_Permissions</permissionSets>
+    <permissionSets>enotesreport__Create_Enhanced_Notes_Reports</permissionSets>
+    <permissionSets>enotesreport__Delete_Enhanced_Notes_Reports</permissionSets>
+    <permissionSets>enotesreport__View_Enhanced_Notes_Reports</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Linked_Attachment_Count__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Linked Attachment Count</label>
+    <summaryFilterItems>
+        <field>XFILES__Link__c.XFILES__Related_Object_Type__c</field>
+        <operation>notEqual</operation>
+        <value>Document</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>XFILES__Link__c.XFILES__Related_Object_Type__c</field>
+        <operation>notEqual</operation>
+        <value>Content</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>XFILES__Link__c.XFILES__Related_Object_Type__c</field>
+        <operation>notEqual</operation>
+        <value>&apos;&apos;</value>
+    </summaryFilterItems>
+    <summaryForeignKey>XFILES__Link__c.XFILES__Parent_Content__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

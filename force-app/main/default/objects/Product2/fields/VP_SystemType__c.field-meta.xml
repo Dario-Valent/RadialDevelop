@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_SystemType__c</fullName>
+    <label>Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Family</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BESS</fullName>
+                <default>false</default>
+                <label>BESS</label>
+            </value>
+            <value>
+                <fullName>Carport PV</fullName>
+                <default>false</default>
+                <label>Carport PV</label>
+            </value>
+            <value>
+                <fullName>EV Chargers</fullName>
+                <default>false</default>
+                <label>EV Chargers</label>
+            </value>
+            <value>
+                <fullName>Ground Mounted PV</fullName>
+                <default>false</default>
+                <label>Ground Mounted PV</label>
+            </value>
+            <value>
+                <fullName>Rooftop PV</fullName>
+                <default>false</default>
+                <label>Rooftop PV</label>
+            </value>
+            <value>
+                <fullName>PPA</fullName>
+                <default>false</default>
+                <label>PPA</label>
+            </value>
+            <value>
+                <fullName>Site Lease</fullName>
+                <default>false</default>
+                <label>Site Lease</label>
+            </value>
+            <value>
+                <fullName>System Lease</fullName>
+                <default>false</default>
+                <label>System Lease</label>
+            </value>
+            <value>
+                <fullName>Development Services Agreement</fullName>
+                <default>false</default>
+                <label>Development Services Agreement</label>
+            </value>
+            <value>
+                <fullName>Parking Garage PV</fullName>
+                <default>false</default>
+                <label>Parking Garage PV</label>
+            </value>
+            <value>
+                <fullName>Module</fullName>
+                <default>false</default>
+                <label>Module</label>
+            </value>
+            <value>
+                <fullName>Inverter</fullName>
+                <default>false</default>
+                <label>Inverter</label>
+            </value>
+            <value>
+                <fullName>Racking</fullName>
+                <default>false</default>
+                <label>Racking</label>
+            </value>
+            <value>
+                <fullName>DAS</fullName>
+                <default>false</default>
+                <label>DAS</label>
+            </value>
+            <value>
+                <fullName>Carport PV, Rooftop PV</fullName>
+                <default>false</default>
+                <label>Carport PV, Rooftop PV</label>
+            </value>
+            <value>
+                <fullName>BESS, Ground Mounted PV</fullName>
+                <default>false</default>
+                <label>BESS, Ground Mounted PV</label>
+            </value>
+            <value>
+                <fullName>Lease</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Lease</label>
+            </value>
+            <value>
+                <fullName>Parking Garage</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Parking Garage</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Equipment</controllingFieldValue>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>BESS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Equipment</controllingFieldValue>
+            <valueName>Module</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Equipment</controllingFieldValue>
+            <valueName>Inverter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Equipment</controllingFieldValue>
+            <valueName>Racking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Equipment</controllingFieldValue>
+            <valueName>DAS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>Carport PV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>EV Chargers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>Ground Mounted PV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>Rooftop PV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>Parking Garage PV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>Carport PV, Rooftop PV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Physical Product</controllingFieldValue>
+            <valueName>BESS, Ground Mounted PV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Financial Product</controllingFieldValue>
+            <valueName>PPA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Financial Product</controllingFieldValue>
+            <valueName>Site Lease</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Financial Product</controllingFieldValue>
+            <valueName>System Lease</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Financial Product</controllingFieldValue>
+            <valueName>Development Services Agreement</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

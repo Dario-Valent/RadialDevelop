@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__ManagedSubClause</fullName>
+    <active>true</active>
+    <description>Record Type for Managed Sub Clause</description>
+    <label>Managed Sub Clause</label>
+    <picklistValues>
+        <picklist>APXT_Redlining__Source_Action__c</picklist>
+        <values>
+            <fullName>Original</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Swapped</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

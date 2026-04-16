@@ -1,0 +1,229 @@
+<messaging:emailTemplate subject="Work Order – {!relatedTo.WorkOrderNumber}" recipientType="Contact" relatedToType="WorkOrder">
+        <messaging:htmlEmailBody >
+            <html>
+            <head>
+                <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+                <style type="text/css">
+                    body, table, td { font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #222; }
+                    .container { width: 100%; background: #f5f7fb; padding: 20px 0; }
+                    .card { width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #e5e7eb; }
+                    .header { padding: 20px 24px; border-bottom: 1px solid #e5e7eb; }
+                    .title { font-size: 20px; font-weight: bold; margin: 0; }
+                    .muted { color: #6b7280; font-size: 12px; }
+                    .section { padding: 16px 24px; }
+                    .section-title { font-size: 14px; font-weight: bold; color: #111827; padding-bottom: 8px; border-bottom: 2px solid #e5e7eb; }
+                    .pair { padding: 8px 0; }
+                    .label { width: 35%; vertical-align: top; color: #374151; font-weight: bold; padding-right: 8px; }
+                    .value { width: 65%; vertical-align: top; color: #111827; }
+                    .small { font-size: 12px; color: #374151; }
+                    .footer { padding: 16px 24px; background: #f9fafb; border-top: 1px solid #e5e7eb; font-size: 12px; color: #6b7280; }
+                    .mono { font-family: Consolas, "Courier New", monospace; }
+                </style>
+            </head>
+
+            <body>
+                <table class="container" width="100%">
+                    <tr>
+                        <td align="center">
+                            <table class="card" width="100%">
+
+                                <!-- HEADER -->
+                                <tr>
+                                    <td class="header">
+                                        <table width="100%" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td align="left">
+                                                    <img src="{!URLFOR($Resource.RadialLogo)}"
+                                                        alt="Radial Power"
+                                                        style="max-width:180px; height:auto; display:block; margin-bottom:12px;" />
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <p class="title">Work Order – {!relatedTo.WorkOrderNumber}</p>
+                                                    <p class="muted">Radial Power, LLC · 1330 Post Oak Blvd. #1175 · Houston, TX 77056</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+
+                                <!-- REQUEST OVERVIEW -->
+                                <tr>
+                                    <td class="section">
+                                        <div class="section-title">Request Overview</div>
+                                        <table width="100%">
+                                            <tr class="pair">
+                                                <td class="label">Requested Date</td>
+                                                <td class="value">{!MONTH(relatedTo.VP_ServiceAssignedDate__c)}/{!DAY(relatedTo.VP_ServiceAssignedDate__c)}/{!YEAR(relatedTo.VP_ServiceAssignedDate__c)}</td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Provider</td>
+                                                <td class="value">{!relatedTo.VP_ServiceProvider__r.Name}</td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Site Name</td>
+                                                <td class="value">{!relatedTo.Asset.Name} <br/>
+                                                                  {!relatedTo.Asset.VP_Asset_Description__c}
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">System Address</td>
+                                                <td class="value">
+                                                    {!relatedTo.Asset.VP_Location__r.VisitorAddress.Street}{!IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.City)), ", " & relatedTo.Asset.VP_Location__r.VisitorAddress.City, "")}{!IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.State)), ", " & relatedTo.Asset.VP_Location__r.VisitorAddress.State, "")}{!IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.PostalCode)), IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.State)), " " & relatedTo.Asset.VP_Location__r.VisitorAddress.PostalCode, " " & relatedTo.Asset.VP_Location__r.VisitorAddress.PostalCode), "")}
+
+                                                    <br/>{!relatedTo.Asset.VP_Location__r.VP_Lat_Long__c} (Site)
+                                                    <br/>{!IF(
+                                                            OR(
+                                                                NOT(ISBLANK(relatedTo.Asset.VP_Latitude_POI__c)),
+                                                                NOT(ISBLANK(relatedTo.Asset.Longitude_POI__c))
+                                                            ),
+                                                            TEXT(relatedTo.Asset.VP_Latitude_POI__c) & ", " & TEXT(relatedTo.Asset.Longitude_POI__c) & " (POI)",
+                                                            TEXT(relatedTo.Asset.VP_Latitude_POI__c) & " " & TEXT(relatedTo.Asset.Longitude_POI__c)
+                                                        )}
+                  
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Site Contact Detail</td>
+                                                <td class="value">
+                                                    {!relatedTo.Account.VP_Onsite_Contact__r.FirstName} {!relatedTo.Account.VP_Onsite_Contact__r.LastName}
+                                                    <apex:outputPanel rendered="{!NOT(ISBLANK(relatedTo.Account.VP_Onsite_Contact__r.Phone))}">
+                                                        <br/>Office: {!relatedTo.Account.VP_Onsite_Contact__r.Phone}
+                                                    </apex:outputPanel>
+                                                    <apex:outputPanel rendered="{!NOT(ISBLANK(relatedTo.Account.VP_Onsite_Contact__r.MobilePhone))}">
+                                                        <br/>Mobile: {!relatedTo.Account.VP_Onsite_Contact__r.MobilePhone}
+                                                    </apex:outputPanel>
+                                                    <apex:outputPanel rendered="{!NOT(ISBLANK(relatedTo.Account.VP_Onsite_Contact__r.Email))}">
+                                                        <br/>{!relatedTo.Account.VP_Onsite_Contact__r.Email}
+                                                    </apex:outputPanel>
+
+
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Site Access Detail</td>
+                                                <td class="value">
+                                                    {!relatedTo.Asset.VP_Location__r.VP_SiteAccessDetails__c}<br/>
+                                                    {!relatedTo.Asset.VP_Location__r.VP_GateCode__c}<br/>
+                                                    {!relatedTo.VP_CustomerNotificationRequirement__c}
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- REQUEST DETAILS -->
+                                <tr>
+                                    <td class="section">
+                                        <div class="section-title">Request Details</div>
+                                        <table width="100%">
+                                            <tr class="pair">
+                                                <td class="label">Request Type</td>
+                                                <td class="value">{!relatedTo.Case.Type} – {!relatedTo.Case.VP_SubType__c}</td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Work Order Details</td>
+                                                <td class="value">{!relatedTo.VP_ServiceRequestDetails__c}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- SYSTEM DETAILS -->
+                                <tr>
+                                    <td class="section">
+                                        <div class="section-title">System Details</div>
+                                        <table width="100%">
+                                            <tr class="pair">
+                                                <td class="label">System Type</td>
+                                                <td class="value">{!relatedTo.Asset.VP_SystemType__c}</td>
+                                            </tr>
+                                            <tr class="pair">
+                                                <td class="label">System Size (PV)</td>
+                                                <td class="value">
+                                                    {!IF(
+                                                        ISBLANK(relatedTo.Asset.VP_SystemSizeKWDC__c),
+                                                        "",
+                                                        TEXT(relatedTo.Asset.VP_SystemSizeKWDC__c) & " kWDC"
+                                                    )}
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">System Size (Battery)</td>
+                                                <td class="value">
+                                                    {!IF(
+                                                        ISBLANK(relatedTo.Asset.VP_Energy_Storage_MWhDC__c),
+                                                        "",
+                                                        TEXT(relatedTo.Asset.VP_Energy_Storage_MWhDC__c) & " MWhDC"
+                                                    )}
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">In-Service Date</td>
+                                                <td class="value">{!MONTH(relatedTo.Asset.VP_COD__c)}/{!DAY(relatedTo.Asset.VP_COD__c)}/{!YEAR(relatedTo.Asset.VP_COD__c)}</td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Utility</td>
+                                                <td class="value">
+                                                    {!relatedTo.Asset.VP_Utility__r.Name}
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Utility Phone Number</td>
+                                                <td class="value">
+                                                    {!relatedTo.Asset.VP_Utility__r.VP_Primary_Contact__r.Phone}
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Utility Meter Number</td>
+                                                <td class="value">
+                                                    {!relatedTo.Asset.VP_Utility_Meter_Number__c}
+                                                </td>
+                                            </tr>
+
+                                            <tr class="pair">
+                                                <td class="label">Manufacturer Portal Detail</td>
+                                                <td class="value">{!relatedTo.VP_Manufacturer_Portal_Detail__c}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- PROVIDER INSTRUCTIONS -->
+                                <tr>
+                                    <td class="section small">
+                                        <p>Please provide service acceptance and estimated scheduled date within 2 business days from the service request date.</p>
+                                        <p>Please provide a summary of work completed, resolution and photos, in a service report within 5 business days of completion date. All invoices are due to Radial within 30 days of completion date and require a submitted service report to be approved for payment.</p>
+                                        <p>For support contact: <a href="mailto:service@radialpower.com">service@radialpower.com</a></p>
+                                    </td>
+                                </tr>
+
+                                <!-- FOOTER -->
+                                <tr>
+                                    <td class="footer">
+                                        <span class="mono">Work Order – {!relatedTo.WorkOrderNumber}</span><br/>
+                                        This message may contain confidential information intended only for the recipient.
+                                    </td>
+                                </tr>
+
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+        </messaging:htmlEmailBody>
+</messaging:emailTemplate>

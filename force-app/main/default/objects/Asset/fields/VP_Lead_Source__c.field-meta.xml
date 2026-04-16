@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Lead_Source__c</fullName>
+    <label>Lead Source</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Amergy Solar</fullName>
+                <default>false</default>
+                <label>Amergy Solar</label>
+            </value>
+            <value>
+                <fullName>Advanced Solar Projects</fullName>
+                <default>false</default>
+                <label>Advanced Solar Projects</label>
+            </value>
+            <value>
+                <fullName>Carson Power</fullName>
+                <default>false</default>
+                <label>Carson Power</label>
+            </value>
+            <value>
+                <fullName>Clean Field Power</fullName>
+                <default>false</default>
+                <label>Clean Field Power</label>
+            </value>
+            <value>
+                <fullName>Direct</fullName>
+                <default>false</default>
+                <label>Direct</label>
+            </value>
+            <value>
+                <fullName>Galehead</fullName>
+                <default>false</default>
+                <label>Galehead</label>
+            </value>
+            <value>
+                <fullName>Green Bridge</fullName>
+                <default>false</default>
+                <label>Green Bridge</label>
+            </value>
+            <value>
+                <fullName>Lumen</fullName>
+                <default>false</default>
+                <label>Lumen</label>
+            </value>
+            <value>
+                <fullName>Luminous</fullName>
+                <default>false</default>
+                <label>Luminous</label>
+            </value>
+            <value>
+                <fullName>New Columbia Solar</fullName>
+                <default>false</default>
+                <label>New Columbia Solar</label>
+            </value>
+            <value>
+                <fullName>Norbut</fullName>
+                <default>false</default>
+                <label>Norbut</label>
+            </value>
+            <value>
+                <fullName>OnSwitch</fullName>
+                <default>false</default>
+                <label>OnSwitch</label>
+            </value>
+            <value>
+                <fullName>OYA</fullName>
+                <default>false</default>
+                <label>OYA</label>
+            </value>
+            <value>
+                <fullName>RIC</fullName>
+                <default>false</default>
+                <label>RIC</label>
+            </value>
+            <value>
+                <fullName>SRE</fullName>
+                <default>false</default>
+                <label>SRE</label>
+            </value>
+            <value>
+                <fullName>Trinary</fullName>
+                <default>false</default>
+                <label>Trinary</label>
+            </value>
+            <value>
+                <fullName>6GM</fullName>
+                <default>false</default>
+                <label>6GM</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

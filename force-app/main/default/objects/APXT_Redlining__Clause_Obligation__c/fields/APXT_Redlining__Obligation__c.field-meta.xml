@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Obligation__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Links the Obligation</description>
+    <label>Obligation</label>
+    <referenceTo>APXT_Redlining__Obligation__c</referenceTo>
+    <relationshipLabel>Clause Obligations</relationshipLabel>
+    <relationshipName>Clause_Obligations</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Activation_Start_Time__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Feature Activation Start Time</description>
+    <inlineHelpText>Feaure Activation Start Time</inlineHelpText>
+    <label>Activation Start Time</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

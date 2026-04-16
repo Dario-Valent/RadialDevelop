@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__IsStandard__c</fullName>
+    <deprecated>false</deprecated>
+    <formula>NOT(ISBLANK(APXT_Redlining__Latest_Revision__r.APXT_Redlining__Clause_Revision__c))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is Standard</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

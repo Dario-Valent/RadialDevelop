@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Site_Name__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Site name will be saved</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Site Name</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

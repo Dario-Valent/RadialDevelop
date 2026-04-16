@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AllAssets</fullName>
+    <columns>ASSET.NAME</columns>
+    <columns>VP_Asset_Description__c</columns>
+    <columns>ASSET.RECORDTYPE</columns>
+    <columns>ASSET.STATUS</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>VP_Location__c</columns>
+    <columns>VP_Product_Name__c</columns>
+    <columns>VP_SystemType__c</columns>
+    <columns>ASSET.QUANTITY</columns>
+    <columns>ASSET.PARENT</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Assets</label>
+</ListView>

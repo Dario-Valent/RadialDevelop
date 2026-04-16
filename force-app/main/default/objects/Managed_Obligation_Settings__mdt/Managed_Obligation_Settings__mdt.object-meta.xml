@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Primarily used for configuring how many days in advance should a case be created based on Next Due Date</description>
+    <label>Managed Obligation Settings</label>
+    <pluralLabel>Managed Obligation Settings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

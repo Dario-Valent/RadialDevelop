@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Enable_Import__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>This field is to enable Import feature in xfiles</description>
+    <label>Enable Import</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

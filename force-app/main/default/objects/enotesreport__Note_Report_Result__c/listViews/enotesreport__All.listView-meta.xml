@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>enotesreport__All</fullName>
+    <columns>NAME</columns>
+    <columns>enotesreport__Content_Document_Id__c</columns>
+    <columns>OBJECT_ID</columns>
+    <columns>enotesreport__Report_Name__c</columns>
+    <columns>enotesreport__Last_Modified_Date__c</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

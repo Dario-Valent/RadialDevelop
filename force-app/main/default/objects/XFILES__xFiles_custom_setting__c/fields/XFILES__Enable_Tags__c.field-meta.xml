@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Enable_Tags__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <inlineHelpText>This field governs whether the &quot;Tags&quot; button is visible in the Bisync component. When the &quot;Tags&quot; option is active, users can utilize the &quot;Tags&quot; feature to create or update the columns values to display in the Bisync component.</inlineHelpText>
+    <label>Enable Tags</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

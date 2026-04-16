@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Enable_Download_All__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <inlineHelpText>The &quot;Enable Download All&quot; field governs whether users have the permission to download files within the Bisync component.</inlineHelpText>
+    <label>Enable Download All</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

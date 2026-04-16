@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <description>RPS-576</description>
+    <label>Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Spam</fullName>
+                <default>false</default>
+                <label>Spam</label>
+            </value>
+            <value>
+                <fullName>Phishing</fullName>
+                <default>false</default>
+                <label>Phishing</label>
+            </value>
+            <value>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+                <label>Marketing</label>
+            </value>
+            <value>
+                <fullName>Sales</fullName>
+                <default>false</default>
+                <label>Sales</label>
+            </value>
+            <value>
+                <fullName>General</fullName>
+                <default>false</default>
+                <label>General</label>
+            </value>
+            <value>
+                <fullName>Finance/Accounts Receivable</fullName>
+                <default>false</default>
+                <label>Finance/Accounts Receivable</label>
+            </value>
+            <value>
+                <fullName>Vendor Inquiry</fullName>
+                <default>false</default>
+                <label>Vendor Inquiry</label>
+            </value>
+            <value>
+                <fullName>Partner Inquiry/Collaboration</fullName>
+                <default>false</default>
+                <label>Partner Inquiry/Collaboration</label>
+            </value>
+            <value>
+                <fullName>General Provider</fullName>
+                <default>false</default>
+                <label>General Provider</label>
+            </value>
+            <value>
+                <fullName>Quote</fullName>
+                <default>false</default>
+                <label>Quote</label>
+            </value>
+            <value>
+                <fullName>Work Order</fullName>
+                <default>false</default>
+                <label>Work Order</label>
+            </value>
+            <value>
+                <fullName>Service Report</fullName>
+                <default>false</default>
+                <label>Service Report</label>
+            </value>
+            <value>
+                <fullName>Production Report</fullName>
+                <default>false</default>
+                <label>Production Report</label>
+            </value>
+            <value>
+                <fullName>Horizon / GPM</fullName>
+                <default>false</default>
+                <label>Horizon / GPM</label>
+            </value>
+            <value>
+                <fullName>OEM</fullName>
+                <default>false</default>
+                <label>OEM</label>
+            </value>
+            <value>
+                <fullName>Escalation</fullName>
+                <default>false</default>
+                <label>Escalation</label>
+            </value>
+            <value>
+                <fullName>Billing</fullName>
+                <default>false</default>
+                <label>Billing</label>
+            </value>
+            <value>
+                <fullName>Aggregator</fullName>
+                <default>false</default>
+                <label>Aggregator</label>
+            </value>
+            <value>
+                <fullName>Report</fullName>
+                <default>false</default>
+                <label>Report</label>
+            </value>
+            <value>
+                <fullName>Service</fullName>
+                <default>false</default>
+                <label>Service</label>
+            </value>
+            <value>
+                <fullName>Regulatory / Compliance</fullName>
+                <default>false</default>
+                <label>Regulatory / Compliance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

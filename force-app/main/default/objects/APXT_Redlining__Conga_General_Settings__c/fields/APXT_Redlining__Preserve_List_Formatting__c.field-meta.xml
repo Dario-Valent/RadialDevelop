@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Preserve_List_Formatting__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Preserves bulletted and numbered list formatting from document extracted text.</description>
+    <inlineHelpText>Preserves bulletted and numbered list formatting from document extracted text.</inlineHelpText>
+    <label>Preserve List Formatting</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

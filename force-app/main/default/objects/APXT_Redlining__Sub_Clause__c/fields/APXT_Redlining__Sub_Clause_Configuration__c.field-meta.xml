@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Sub_Clause_Configuration__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <deprecated>false</deprecated>
+    <label>Sub Clause Configuration</label>
+    <referenceTo>APXT_Redlining__Clause_Configuration__c</referenceTo>
+    <relationshipLabel>Sub Clause Configurations</relationshipLabel>
+    <relationshipName>Sub_Clause_Configuration_Lookup</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

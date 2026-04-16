@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Can_Share__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>This field is used for sharing files to the site user.</description>
+    <inlineHelpText>This field is used for sharing files to the site user.</inlineHelpText>
+    <label>Can Share</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

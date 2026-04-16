@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Multi_Site_Reference_Field_API_Name__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Multi Site field reference Api name is stored</description>
+    <externalId>false</externalId>
+    <label>Multi Site Reference Field API Name</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

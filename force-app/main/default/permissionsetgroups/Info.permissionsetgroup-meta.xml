@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Info</label>
+    <permissionSets>Account_View_Only</permissionSets>
+    <permissionSets>Asset_View_Only</permissionSets>
+    <permissionSets>Case_EmailToCase_Info_Edit_Access</permissionSets>
+    <permissionSets>Contact_Edit</permissionSets>
+    <permissionSets>Email_To_Case_Send_Email_Access</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

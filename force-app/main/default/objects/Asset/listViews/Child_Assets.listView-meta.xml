@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Child_Assets</fullName>
+    <columns>ASSET.NAME</columns>
+    <columns>ASSET.STATUS</columns>
+    <columns>VP_Product_Name__c</columns>
+    <columns>VP_SystemType__c</columns>
+    <columns>ASSET.QUANTITY</columns>
+    <columns>ASSET.INSTALL_DATE</columns>
+    <columns>ASSET.USAGE_END_DATE</columns>
+    <columns>ASSET.PARENT</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ASSET.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Asset.VP_Child_Asset</value>
+    </filters>
+    <label>Child Assets</label>
+</ListView>

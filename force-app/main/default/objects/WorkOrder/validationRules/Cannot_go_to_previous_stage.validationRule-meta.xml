@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_go_to_previous_stage</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR,
+    ISCHANGED(Status),
+    NOT(ISBLANK(PRIORVALUE(Status))),
+    CASE(PRIORVALUE(Status),
+        &quot;New&quot;, 1,
+        &quot;Assigned&quot;, 2,
+        &quot;Accepted&quot;, 3,
+        &quot;Work Complete&quot;, 4,
+        &quot;Closed&quot;, 5,
+        &quot;Canceled&quot;, 5,
+        0
+    ) &gt; 
+    CASE(Status,
+        &quot;New&quot;, 1,
+        &quot;Assigned&quot;, 2,
+        &quot;Accepted&quot;, 3,
+        &quot;Work Complete&quot;, 4,
+        &quot;Closed&quot;, 5,
+        &quot;Canceled&quot;, 5,
+        0
+    )
+)</errorConditionFormula>
+    <errorMessage>You cannot move to previous stage.</errorMessage>
+</ValidationRule>

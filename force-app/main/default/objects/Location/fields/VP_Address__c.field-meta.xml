@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Address__c</fullName>
+    <description>Formula retrieves the address from the Visitor Address field</description>
+    <externalId>false</externalId>
+    <formula>VisitorAddress.Street &amp;
+&quot;, &quot; &amp;
+VisitorAddress.City &amp;
+&quot;, &quot; &amp;
+VisitorAddress.State &amp;
+&quot; &quot; &amp;
+VisitorAddress.PostalCode &amp;
+&quot;, &quot; &amp;
+VisitorAddress.Country</formula>
+    <inlineHelpText>Formula retrieves the address from the Visitor Address field</inlineHelpText>
+    <label>Address</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

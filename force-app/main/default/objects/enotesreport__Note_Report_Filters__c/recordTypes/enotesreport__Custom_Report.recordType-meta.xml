@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>enotesreport__Custom_Report</fullName>
+    <active>true</active>
+    <description>Build a custom notes report from scratch.</description>
+    <label>Custom Report</label>
+    <picklistValues>
+        <picklist>enotesreport__Email_Schedule_Frequency__c</picklist>
+        <values>
+            <fullName>Daily</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Weekly</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__List_Selected_Columns__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Holds the value of the selected columns of the list component</description>
+    <label>List_Selected_Columns</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>TextArea</type>
+</CustomField>

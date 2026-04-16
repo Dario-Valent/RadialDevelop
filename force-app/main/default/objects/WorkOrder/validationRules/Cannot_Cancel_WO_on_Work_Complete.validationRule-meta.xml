@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Cancel_WO_on_Work_Complete</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  ISPICKVAL( Status , &quot;Canceled&quot;),
+  OR(
+    ISPICKVAL(PRIORVALUE( Status ), &quot;Work Complete&quot; ),
+    ISPICKVAL(PRIORVALUE( Status ), &quot;Closed&quot; )
+  )
+)</errorConditionFormula>
+    <errorMessage>A WO cannot be cancelled once the work is complete.</errorMessage>
+</ValidationRule>

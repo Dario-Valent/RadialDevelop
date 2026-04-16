@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_Subtype_cannot_change</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  !$Permission.ByPassVR,
+  NOT(ISNEW()),
+  OR(
+    RecordType.DeveloperName = &quot;VP_Asset_Management_Email&quot;,
+    RecordType.DeveloperName = &quot;VP_Maintenance_Email&quot;,
+    RecordType.DeveloperName = &quot;VP_Info_Email&quot;
+  ),
+  NOT(ISCHANGED(RecordTypeId)),
+  OR(
+    ISCHANGED(Type),
+    ISCHANGED(VP_SubType__c)
+  )
+)</errorConditionFormula>
+    <errorMessage>Type and Subtype values cannot be changed.</errorMessage>
+</ValidationRule>

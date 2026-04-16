@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_ChildAsset_Account_Match_Parent</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    $RecordType.DeveloperName = &quot;VP_Child_Asset&quot;,
+    NOT(ISBLANK(ParentId)),
+    NOT(ISBLANK(Parent.AccountId)),
+    AccountId &lt;&gt; Parent.AccountId
+)</errorConditionFormula>
+    <errorMessage>Child Asset Account must match the Parent Asset Account.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Modify_Cancelled_WO</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR,
+    NOT(ISNEW()),
+    ISPICKVAL(PRIORVALUE(Status), &quot;Canceled&quot;)
+)</errorConditionFormula>
+    <errorMessage>You cannot modify cancelled work orders.</errorMessage>
+</ValidationRule>

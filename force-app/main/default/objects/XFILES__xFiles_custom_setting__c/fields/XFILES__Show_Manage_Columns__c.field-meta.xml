@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Show_Manage_Columns__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Manage colums button enable or disable</description>
+    <label>Show Manage Columns</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

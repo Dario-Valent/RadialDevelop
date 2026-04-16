@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__File_created_By__c</fullName>
+    <deprecated>false</deprecated>
+    <description>File created By</description>
+    <externalId>false</externalId>
+    <inlineHelpText>File created By</inlineHelpText>
+    <label>File created By</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

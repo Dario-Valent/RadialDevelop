@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CategorySubcategory__c</fullName>
+    <label>CategorySubcategory</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Business Development : Customer Profile</fullName>
+                <default>false</default>
+                <label>Business Development : Customer Profile</label>
+            </value>
+            <value>
+                <fullName>Business Development : Investment Memo</fullName>
+                <default>false</default>
+                <label>Business Development : Investment Memo</label>
+            </value>
+            <value>
+                <fullName>Business Development : Offtake Credit Assessment</fullName>
+                <default>false</default>
+                <label>Business Development : Offtake Credit Assessment</label>
+            </value>
+            <value>
+                <fullName>Business Development : Pricing Package</fullName>
+                <default>false</default>
+                <label>Business Development : Pricing Package</label>
+            </value>
+            <value>
+                <fullName>Construction : Construction Photos</fullName>
+                <default>false</default>
+                <label>Construction : Construction Photos</label>
+            </value>
+            <value>
+                <fullName>Construction : Construction Reports</fullName>
+                <default>false</default>
+                <label>Construction : Construction Reports</label>
+            </value>
+            <value>
+                <fullName>Engineering : AutoCAD</fullName>
+                <default>false</default>
+                <label>Engineering : AutoCAD</label>
+            </value>
+            <value>
+                <fullName>Engineering : Design Sets 30, 60, 90, and 100</fullName>
+                <default>false</default>
+                <label>Engineering : Design Sets 30, 60, 90, and 100</label>
+            </value>
+            <value>
+                <fullName>Engineering : Equipment Info</fullName>
+                <default>false</default>
+                <label>Engineering : Equipment Info</label>
+            </value>
+            <value>
+                <fullName>Engineering : Production Simluation</fullName>
+                <default>false</default>
+                <label>Engineering : Production Simluation</label>
+            </value>
+            <value>
+                <fullName>EPC &amp; Supply Chain : EPC Contracting</fullName>
+                <default>false</default>
+                <label>EPC &amp; Supply Chain : EPC Contracting</label>
+            </value>
+            <value>
+                <fullName>EPC &amp; Supply Chain : EPC QA &amp; Deficiency Docs</fullName>
+                <default>false</default>
+                <label>EPC &amp; Supply Chain : EPC QA &amp; Deficiency Docs</label>
+            </value>
+            <value>
+                <fullName>EPC &amp; Supply Chain : EPC Qualification &amp; Onboarding</fullName>
+                <default>false</default>
+                <label>EPC &amp; Supply Chain : EPC Qualification &amp; Onboarding</label>
+            </value>
+            <value>
+                <fullName>EPC &amp; Supply Chain : Product Warranty</fullName>
+                <default>false</default>
+                <label>EPC &amp; Supply Chain : Product Warranty</label>
+            </value>
+            <value>
+                <fullName>EPC &amp; Supply Chain : Project Cost Budget</fullName>
+                <default>false</default>
+                <label>EPC &amp; Supply Chain : Project Cost Budget</label>
+            </value>
+            <value>
+                <fullName>EPC &amp; Supply Chain : Project Schedule</fullName>
+                <default>false</default>
+                <label>EPC &amp; Supply Chain : Project Schedule</label>
+            </value>
+            <value>
+                <fullName>Incentives &amp; RECs : REC Documentation</fullName>
+                <default>false</default>
+                <label>Incentives &amp; RECs : REC Documentation</label>
+            </value>
+            <value>
+                <fullName>Legal : Aggregator Agreements</fullName>
+                <default>false</default>
+                <label>Legal : Aggregator Agreements</label>
+            </value>
+            <value>
+                <fullName>Legal : Bank Accounts</fullName>
+                <default>false</default>
+                <label>Legal : Bank Accounts</label>
+            </value>
+            <value>
+                <fullName>Legal : Corporate Docs</fullName>
+                <default>false</default>
+                <label>Legal : Corporate Docs</label>
+            </value>
+            <value>
+                <fullName>Legal : Decommissioning Bond</fullName>
+                <default>false</default>
+                <label>Legal : Decommissioning Bond</label>
+            </value>
+            <value>
+                <fullName>Legal : Offtake</fullName>
+                <default>false</default>
+                <label>Legal : Offtake</label>
+            </value>
+            <value>
+                <fullName>Legal : Site Control</fullName>
+                <default>false</default>
+                <label>Legal : Site Control</label>
+            </value>
+            <value>
+                <fullName>Legal : Title</fullName>
+                <default>false</default>
+                <label>Legal : Title</label>
+            </value>
+            <value>
+                <fullName>Legal : Transaction Docs</fullName>
+                <default>false</default>
+                <label>Legal : Transaction Docs</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Appraisals</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Appraisals</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Asset Management</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Asset Management</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Commissioning</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Commissioning</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Environmental Compliance</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Environmental Compliance</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Financing Compliance</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Financing Compliance</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Host Account Statement</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Host Account Statement</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Incentive Compliance</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Incentive Compliance</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Insurance</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Insurance</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Monitoring and Reporting</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Monitoring and Reporting</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : O&amp;M</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : O&amp;M</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Offtake Compliance</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Offtake Compliance</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Property Taxes</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Property Taxes</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : PTO Handoff</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : PTO Handoff</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : REC Reports</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : REC Reports</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Satellite Account Statement</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Satellite Account Statement</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Savings Case Support</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Savings Case Support</label>
+            </value>
+            <value>
+                <fullName>O&amp;M &amp; Asset Management : Site Control Compliance</fullName>
+                <default>false</default>
+                <label>O&amp;M &amp; Asset Management : Site Control Compliance</label>
+            </value>
+            <value>
+                <fullName>Permits : AHJ Permit-Other</fullName>
+                <default>false</default>
+                <label>Permits : AHJ Permit-Other</label>
+            </value>
+            <value>
+                <fullName>Permits : Building Permit</fullName>
+                <default>false</default>
+                <label>Permits : Building Permit</label>
+            </value>
+            <value>
+                <fullName>Permits : DOT HOP Permit</fullName>
+                <default>false</default>
+                <label>Permits : DOT HOP Permit</label>
+            </value>
+            <value>
+                <fullName>Permits : Fence Permit</fullName>
+                <default>false</default>
+                <label>Permits : Fence Permit</label>
+            </value>
+            <value>
+                <fullName>Permits : Fire Department Permit</fullName>
+                <default>false</default>
+                <label>Permits : Fire Department Permit</label>
+            </value>
+            <value>
+                <fullName>Permits : NPDES Permit</fullName>
+                <default>false</default>
+                <label>Permits : NPDES Permit</label>
+            </value>
+            <value>
+                <fullName>Permits : Special Use Permit (SUP)</fullName>
+                <default>false</default>
+                <label>Permits : Special Use Permit (SUP)</label>
+            </value>
+            <value>
+                <fullName>Permits : Zoning Approval</fullName>
+                <default>false</default>
+                <label>Permits : Zoning Approval</label>
+            </value>
+            <value>
+                <fullName>Site Studies : ALTA Surveys</fullName>
+                <default>false</default>
+                <label>Site Studies : ALTA Surveys</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Archeological Study</fullName>
+                <default>false</default>
+                <label>Site Studies : Archeological Study</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Endangered Species Survey</fullName>
+                <default>false</default>
+                <label>Site Studies : Endangered Species Survey</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Environmental Studies: Phase I, Phase II</fullName>
+                <default>false</default>
+                <label>Site Studies : Environmental Studies: Phase I, Phase II</label>
+            </value>
+            <value>
+                <fullName>Site Studies : FAA Obstruction Study</fullName>
+                <default>false</default>
+                <label>Site Studies : FAA Obstruction Study</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Floodplain/FEMA Map Review</fullName>
+                <default>false</default>
+                <label>Site Studies : Floodplain/FEMA Map Review</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Geotechnical</fullName>
+                <default>false</default>
+                <label>Site Studies : Geotechnical</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Pile Load Test</fullName>
+                <default>false</default>
+                <label>Site Studies : Pile Load Test</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Roof Warranty</fullName>
+                <default>false</default>
+                <label>Site Studies : Roof Warranty</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Site Assessment Report</fullName>
+                <default>false</default>
+                <label>Site Studies : Site Assessment Report</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Stormwater Management Feasibility</fullName>
+                <default>false</default>
+                <label>Site Studies : Stormwater Management Feasibility</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Tribal land approval</fullName>
+                <default>false</default>
+                <label>Site Studies : Tribal land approval</label>
+            </value>
+            <value>
+                <fullName>Site Studies : Wetland Delineations Study</fullName>
+                <default>false</default>
+                <label>Site Studies : Wetland Delineations Study</label>
+            </value>
+            <value>
+                <fullName>Utility : Interconnection Application</fullName>
+                <default>false</default>
+                <label>Utility : Interconnection Application</label>
+            </value>
+            <value>
+                <fullName>Utility : Interconnection Impact Review (IIR)</fullName>
+                <default>false</default>
+                <label>Utility : Interconnection Impact Review (IIR)</label>
+            </value>
+            <value>
+                <fullName>Utility : PUC Approval</fullName>
+                <default>false</default>
+                <label>Utility : PUC Approval</label>
+            </value>
+            <value>
+                <fullName>Utility : Utility Bills</fullName>
+                <default>false</default>
+                <label>Utility : Utility Bills</label>
+            </value>
+            <value>
+                <fullName>Utility : Utility Status Updates</fullName>
+                <default>false</default>
+                <label>Utility : Utility Status Updates</label>
+            </value>
+            <value>
+                <fullName>Utility : Utility Upgrades</fullName>
+                <default>false</default>
+                <label>Utility : Utility Upgrades</label>
+            </value>
+            <value>
+                <fullName>Utility : Utility Works Timeline</fullName>
+                <default>false</default>
+                <label>Utility : Utility Works Timeline</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

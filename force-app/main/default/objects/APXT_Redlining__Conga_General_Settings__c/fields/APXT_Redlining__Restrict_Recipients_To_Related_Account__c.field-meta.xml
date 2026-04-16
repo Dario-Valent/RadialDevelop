@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Restrict_Recipients_To_Related_Account__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Restricts the recipients in Send for Negotiation to Contacts on a record&apos;s related Account. Note: the object on which you use Send for Negotiation will need to have a reference/lookup to the Account object to use this feature.</description>
+    <inlineHelpText>Restricts the recipients in Send for Negotiation to Contacts on a record&apos;s related Account. Note: the object on which you use Send for Negotiation will need to have a reference/lookup to the Account object to use this feature.</inlineHelpText>
+    <label>Restrict Recipients To Related Account</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

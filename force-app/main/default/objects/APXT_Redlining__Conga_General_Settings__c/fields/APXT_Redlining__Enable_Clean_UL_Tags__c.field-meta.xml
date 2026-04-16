@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Enable_Clean_UL_Tags__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>This setting is for enabling the removal of ul (unordered list) tags from clause text.</description>
+    <inlineHelpText>This setting is for enabling the removal of ul (unordered list) tags from clause text.</inlineHelpText>
+    <label>Enable Clean UL Tags</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

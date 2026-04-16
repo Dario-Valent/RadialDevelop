@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_WorkPerformedCategory__c</fullName>
+    <label>Work Performed Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>System Assessment</fullName>
+                <default>false</default>
+                <label>System Assessment</label>
+            </value>
+            <value>
+                <fullName>Performance Testing and Monitoring</fullName>
+                <default>false</default>
+                <label>Performance Testing and Monitoring</label>
+            </value>
+            <value>
+                <fullName>Electrical Repair</fullName>
+                <default>false</default>
+                <label>Electrical Repair</label>
+            </value>
+            <value>
+                <fullName>Structural Repair</fullName>
+                <default>false</default>
+                <label>Structural Repair</label>
+            </value>
+            <value>
+                <fullName>Component Repair</fullName>
+                <default>false</default>
+                <label>Component Repair</label>
+            </value>
+            <value>
+                <fullName>Component Replacement</fullName>
+                <default>false</default>
+                <label>Component Replacement</label>
+            </value>
+            <value>
+                <fullName>Communication Repair</fullName>
+                <default>false</default>
+                <label>Communication Repair</label>
+            </value>
+            <value>
+                <fullName>Panel Cleaning</fullName>
+                <default>false</default>
+                <label>Panel Cleaning</label>
+            </value>
+            <value>
+                <fullName>Vegetation Management</fullName>
+                <default>false</default>
+                <label>Vegetation Management</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Version_Source__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Version Source</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>Negotiate</fullName>
+                <default>false</default>
+                <label>Negotiate</label>
+            </value>
+            <value>
+                <fullName>Open in Word</fullName>
+                <default>false</default>
+                <label>Open in Word</label>
+            </value>
+            <value>
+                <fullName>Approval Request Completed</fullName>
+                <default>false</default>
+                <label>Approval Request Completed</label>
+            </value>
+            <value>
+                <fullName>Office 365 Collaboration</fullName>
+                <default>false</default>
+                <label>Office 365 Collaboration</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Close_wo_Result_and_Resolution</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  !$Permission.ByPassVR,
+  $RecordType.DeveloperName = &quot;VP_Assessment&quot;,
+  ISCHANGED(Status),
+  OR(
+    ISPICKVAL(Status, &quot;Closed&quot;),
+    ISPICKVAL(Status, &quot;Canceled&quot;),
+    ISPICKVAL(Status, &quot;Void&quot;)
+  ),
+  OR(
+    ISBLANK(TEXT(VP_CaseResult__c)),
+    ISBLANK(TEXT( VP_ResolutionType__c ))
+  )
+  
+)</errorConditionFormula>
+    <errorMessage>You cannot close case without Case Result and Resolution Type values.</errorMessage>
+</ValidationRule>

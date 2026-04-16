@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__AutoSync__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Using this user can share file URL via Email with others who are not using Salesforce.</description>
+    <inlineHelpText>Using this user can share file URL via Email with others who are not using Salesforce.</inlineHelpText>
+    <label>Enable Public Link</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

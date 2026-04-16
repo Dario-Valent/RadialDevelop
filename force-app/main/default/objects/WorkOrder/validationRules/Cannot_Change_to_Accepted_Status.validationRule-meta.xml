@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Change_to_Accepted_Status</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR,
+    ISCHANGED(Status),
+    ISPICKVAL(Status, &quot;Accepted&quot;),
+    OR(
+        ISBLANK(VP_ServiceAcceptedDate__c),
+        ISBLANK(VP_ServiceProvider__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Accepted Date is required before a work order can be marked as Accepted. Please ensure all required fields for prior statuses are completed before moving to the next status.</errorMessage>
+</ValidationRule>

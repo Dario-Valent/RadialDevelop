@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Close_without_Work_Order</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  !$Permission.ByPassVR,
+  RecordType.DeveloperName = &quot;VP_ServiceReq&quot;,
+  ISPICKVAL( Status, &quot;Closed&quot;),
+ OR(
+  ISBLANK( VP_WorkOrder__c ),
+  ISBLANK( VP_ScheduleServiceDate__c ),
+  ISBLANK( VP_CompletedServiceDate__c )
+ )
+)</errorConditionFormula>
+    <errorMessage>Work Order details section must be filled before closing this case.</errorMessage>
+</ValidationRule>

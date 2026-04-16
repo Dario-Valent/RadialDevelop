@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Latest_Revision__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <label>Latest Revision</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Revision must be a child of this Managed Clause.</errorMessage>
+        <filterItems>
+            <field>APXT_Redlining__Managed_Clause_Revision__c.APXT_Redlining__Managed_Clause__c</field>
+            <operation>equals</operation>
+            <valueField>$Source.Id</valueField>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>APXT_Redlining__Managed_Clause_Revision__c</referenceTo>
+    <relationshipLabel>Managed Clauses (Latest Revision)</relationshipLabel>
+    <relationshipName>Managed_Clauses_Latest</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

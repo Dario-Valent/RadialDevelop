@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Cancel_without_reason</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( 
+ !$Permission.ByPassVR,
+ RecordType.DeveloperName = &quot;VP_ServiceReq&quot;,
+ ISPICKVAL( Status, &quot;Canceled&quot;),
+ ISBLANK( VP_CancellationReason__c )
+)</errorConditionFormula>
+    <errorDisplayField>VP_CancellationReason__c</errorDisplayField>
+    <errorMessage>Cancellation Reason must have a value for Canceled Status.</errorMessage>
+</ValidationRule>

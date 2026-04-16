@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Chnage_Case_Result</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR, 
+    ISPICKVAL(Status, &quot;Closed&quot;),
+
+    ISCHANGED(VP_CaseResult__c),
+
+    NOT( ISPICKVAL(VP_CaseResult__c, &quot;Void&quot;) )
+)</errorConditionFormula>
+    <errorDisplayField>VP_CaseResult__c</errorDisplayField>
+    <errorMessage>After case has been Closed, Case Result can only be changed to Void.</errorMessage>
+</ValidationRule>

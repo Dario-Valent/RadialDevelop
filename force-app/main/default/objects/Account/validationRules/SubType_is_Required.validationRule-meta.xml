@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SubType_is_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    OR(
+        ISPICKVAL(Type, &quot;Vendor&quot;),
+        ISPICKVAL(Type, &quot;Legal&quot;)
+    ),
+    ISBLANK(VP_AccountSubtype__c)
+)</errorConditionFormula>
+    <errorDisplayField>VP_AccountSubtype__c</errorDisplayField>
+    <errorMessage>Account Subtype is required when Account Type is Vendor or Legal.</errorMessage>
+</ValidationRule>

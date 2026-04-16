@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>APXT_Redlining__Title__c</columns>
+    <columns>VP_Status__c</columns>
+    <columns>APXT_Redlining__Start_Date__c</columns>
+    <columns>VP_Next_Due_Date__c</columns>
+    <columns>VP_Frequency__c</columns>
+    <columns>VP_System_Asset__c</columns>
+    <columns>APXT_Redlining__Risk_Rating__c</columns>
+    <columns>VP_Target_Case_Subtype__c</columns>
+    <columns>VP_Source__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

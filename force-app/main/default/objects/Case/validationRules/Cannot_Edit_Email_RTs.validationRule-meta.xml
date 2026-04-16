@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Edit_Email_RTs</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISNEW()),
+    !$Permission.ByPassVR,
+    OR(
+        AND(
+            RecordType.DeveloperName = &quot;VP_Maintenance_Email&quot;,
+            !$Permission.Case_Email_Maintenance
+        ),
+        AND(
+            RecordType.DeveloperName = &quot;VP_Asset_Management_Email&quot;,
+            !$Permission.Case_Email_Asset_Mgmt_Edit
+        ),
+        AND(
+            RecordType.DeveloperName = &quot;VP_Info_Email&quot;,
+            !$Permission.Case_Email_Info_Edit
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>You cannot edit this case because you don&apos;t have permissions on Record Type.</errorMessage>
+</ValidationRule>

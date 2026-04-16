@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Target_Case_Subtype__c</fullName>
+    <label>Target Case Subtype</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SREC Registration</fullName>
+                <default>false</default>
+                <label>SREC Registration</label>
+            </value>
+            <value>
+                <fullName>EIA 860 Annual Report</fullName>
+                <default>false</default>
+                <label>EIA 860 Annual Report</label>
+            </value>
+            <value>
+                <fullName>PTO Handoff</fullName>
+                <default>false</default>
+                <label>PTO Handoff</label>
+            </value>
+            <value>
+                <fullName>UCC Renewal</fullName>
+                <default>false</default>
+                <label>UCC Renewal</label>
+            </value>
+            <value>
+                <fullName>Annual Lease True-Up</fullName>
+                <default>false</default>
+                <label>Annual Lease True-Up</label>
+            </value>
+            <value>
+                <fullName>Annual ESG Report</fullName>
+                <default>false</default>
+                <label>Annual ESG Report</label>
+            </value>
+            <value>
+                <fullName>Lease Renewal</fullName>
+                <default>false</default>
+                <label>Lease Renewal</label>
+            </value>
+            <value>
+                <fullName>Property Tax Renewal</fullName>
+                <default>false</default>
+                <label>Property Tax Renewal</label>
+            </value>
+            <value>
+                <fullName>Decommissioning Bond Renewal</fullName>
+                <default>false</default>
+                <label>Decommissioning Bond Renewal</label>
+            </value>
+            <value>
+                <fullName>Termination</fullName>
+                <default>false</default>
+                <label>Termination</label>
+            </value>
+            <value>
+                <fullName>EIA Ownership Change Notice</fullName>
+                <default>false</default>
+                <label>EIA Ownership Change Notice</label>
+            </value>
+            <value>
+                <fullName>Community Solar Issue</fullName>
+                <default>false</default>
+                <label>Community Solar Issue</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Require_Text</fullName>
+    <active>false</active>
+    <errorConditionFormula>ISBLANK(APXT_Redlining__Latest_Revision_Text__c)</errorConditionFormula>
+    <errorDisplayField>APXT_Redlining__Latest_Revision_Text__c</errorDisplayField>
+    <errorMessage>Clause text is required.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Asset Management Queue</name>
+    <queueMembers>
+        <users>
+            <user>dario.lizardi@valentpartners.com</user>
+            <user>emily.levitt@valentpartners.com</user>
+            <user>nolan.clark@valentpartners.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_RECMarket__c</fullName>
+    <label>REC Market</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>WREGIS</fullName>
+                <default>false</default>
+                <label>WREGIS</label>
+            </value>
+            <value>
+                <fullName>PJM</fullName>
+                <default>false</default>
+                <label>PJM</label>
+            </value>
+            <value>
+                <fullName>NEPOOL</fullName>
+                <default>false</default>
+                <label>NEPOOL</label>
+            </value>
+            <value>
+                <fullName>ERCOT</fullName>
+                <default>false</default>
+                <label>ERCOT</label>
+            </value>
+            <value>
+                <fullName>MISO</fullName>
+                <default>false</default>
+                <label>MISO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Action__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Action</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Folder Structure Modified</fullName>
+                <default>false</default>
+                <label>Folder Structure Modified</label>
+            </value>
+            <value>
+                <fullName>Object Setup</fullName>
+                <default>false</default>
+                <label>Object Setup</label>
+            </value>
+            <value>
+                <fullName>Storage Setup</fullName>
+                <default>false</default>
+                <label>Storage Setup</label>
+            </value>
+            <value>
+                <fullName>Multi Site/TeamDrive Modified</fullName>
+                <default>false</default>
+                <label>Multi Site/TeamDrive Modified</label>
+            </value>
+            <value>
+                <fullName>Delete Object Setup</fullName>
+                <default>false</default>
+                <label>Delete Object Setup</label>
+            </value>
+            <value>
+                <fullName>Template Structure Modified</fullName>
+                <default>false</default>
+                <label>Template Structure Modified</label>
+            </value>
+            <value>
+                <fullName>File Upload</fullName>
+                <default>false</default>
+                <label>File Upload</label>
+            </value>
+            <value>
+                <fullName>File Download</fullName>
+                <default>false</default>
+                <label>File Download</label>
+            </value>
+            <value>
+                <fullName>File Delete</fullName>
+                <default>false</default>
+                <label>File Delete</label>
+            </value>
+            <value>
+                <fullName>File Copy</fullName>
+                <default>false</default>
+                <label>File Copy</label>
+            </value>
+            <value>
+                <fullName>File Move</fullName>
+                <default>false</default>
+                <label>File Move</label>
+            </value>
+            <value>
+                <fullName>Folder Rename</fullName>
+                <default>false</default>
+                <label>Folder Rename</label>
+            </value>
+            <value>
+                <fullName>Folder Create</fullName>
+                <default>false</default>
+                <label>Folder Create</label>
+            </value>
+            <value>
+                <fullName>Folder Delete</fullName>
+                <default>false</default>
+                <label>Folder Delete</label>
+            </value>
+            <value>
+                <fullName>Folder Share</fullName>
+                <default>false</default>
+                <label>Folder Share</label>
+            </value>
+            <value>
+                <fullName>File/Folder Rename</fullName>
+                <default>false</default>
+                <label>File/Folder Rename</label>
+            </value>
+            <value>
+                <fullName>Export</fullName>
+                <default>false</default>
+                <label>Export</label>
+            </value>
+            <value>
+                <fullName>Template Created</fullName>
+                <default>false</default>
+                <label>Template Created</label>
+            </value>
+            <value>
+                <fullName>File Download/Preview</fullName>
+                <default>false</default>
+                <label>File Download/Preview</label>
+            </value>
+            <value>
+                <fullName>File Preview</fullName>
+                <default>false</default>
+                <label>File Preview</label>
+            </value>
+            <value>
+                <fullName>File Share</fullName>
+                <default>false</default>
+                <label>File Share</label>
+            </value>
+            <value>
+                <fullName>Location Updated</fullName>
+                <default>false</default>
+                <label>Location Updated</label>
+            </value>
+            <value>
+                <fullName>Tags Modified</fullName>
+                <default>false</default>
+                <label>Tags Modified</label>
+            </value>
+            <value>
+                <fullName>Tag Values Updated</fullName>
+                <default>false</default>
+                <label>Tag Values Updated</label>
+            </value>
+            <value>
+                <fullName>Get Files</fullName>
+                <default>false</default>
+                <label>Get Files</label>
+            </value>
+            <value>
+                <fullName>Connected App Modified</fullName>
+                <default>false</default>
+                <label>Connected App Modified</label>
+            </value>
+            <value>
+                <fullName>Open AI Modified</fullName>
+                <default>false</default>
+                <label>Open AI Modified</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

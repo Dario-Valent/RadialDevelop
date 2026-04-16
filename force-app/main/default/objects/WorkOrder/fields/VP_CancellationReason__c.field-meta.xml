@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_CancellationReason__c</fullName>
+    <label>Cancellation Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Service Provider Declined</fullName>
+                <default>false</default>
+                <label>Service Provider Declined</label>
+            </value>
+            <value>
+                <fullName>Service Provider Unresponsive</fullName>
+                <default>false</default>
+                <label>Service Provider Unresponsive</label>
+            </value>
+            <value>
+                <fullName>Service Provider Lead Time</fullName>
+                <default>false</default>
+                <label>Service Provider Lead Time</label>
+            </value>
+            <value>
+                <fullName>Site Access Denied</fullName>
+                <default>false</default>
+                <label>Site Access Denied</label>
+            </value>
+            <value>
+                <fullName>Customer Requested</fullName>
+                <default>false</default>
+                <label>Customer Requested</label>
+            </value>
+            <value>
+                <fullName>Issue Self-Corrected</fullName>
+                <default>false</default>
+                <label>Issue Self-Corrected</label>
+            </value>
+            <value>
+                <fullName>Service Not Required</fullName>
+                <default>false</default>
+                <label>Service Not Required</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

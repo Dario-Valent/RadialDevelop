@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Asset Management</label>
+    <permissionSets>Account_View_Only</permissionSets>
+    <permissionSets>Asset_View_Only</permissionSets>
+    <permissionSets>Asset_View_Only_Child</permissionSets>
+    <permissionSets>Case_Edit</permissionSets>
+    <permissionSets>Case_EmailToCase_AssetMgmt_Edit_Access</permissionSets>
+    <permissionSets>Contact_Edit</permissionSets>
+    <permissionSets>Email_To_Case_Send_Email_Access</permissionSets>
+    <permissionSets>Field_Service_View_Only</permissionSets>
+    <permissionSets>Location_View_Only</permissionSets>
+    <permissionSets>Obligation_Edit</permissionSets>
+    <permissionSets>Product_View_Only</permissionSets>
+    <permissionSets>Reports_Edit_Access</permissionSets>
+    <permissionSets>Reports_View</permissionSets>
+    <permissionSets>XFILES__XfilesProUser</permissionSets>
+    <permissionSets>XfilesPro_Custom_Permissions</permissionSets>
+    <permissionSets>enotesreport__Create_Enhanced_Notes_Reports</permissionSets>
+    <permissionSets>enotesreport__View_Enhanced_Notes_Reports</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Managed_Obligation_Compact_Layout</fullName>
+    <fields>APXT_Redlining__Title__c</fields>
+    <fields>VP_Status__c</fields>
+    <fields>VP_Next_Due_Date__c</fields>
+    <fields>VP_System_Asset__c</fields>
+    <label>Managed Obligation Compact Layout</label>
+</CompactLayout>

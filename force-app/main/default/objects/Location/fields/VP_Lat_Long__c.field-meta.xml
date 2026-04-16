@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Lat_Long__c</fullName>
+    <description>Formula retrieves Lat/Long from Location, if populated, or Visitor Address, if not</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    /* First: use Location (Asset) coords if present */
+    AND(
+        NOT(ISBLANK(Latitude)),
+        NOT(ISBLANK(Longitude))
+    ),
+    TEXT(
+        ROUND(
+            Latitude,
+            6
+        )
+    ) &amp;
+    &quot;, &quot; &amp;
+    TEXT(
+        ROUND(
+            Longitude,
+            6
+        )
+    ),
+
+    /* Else fall back to VisitorAddress coords, full precision */
+    IF(
+        AND(
+            NOT(ISBLANK(VisitorAddress.Latitude)),
+            NOT(ISBLANK(VisitorAddress.Longitude))
+        ),
+        TEXT(VisitorAddress.Latitude) &amp;
+        &quot;, &quot; &amp;
+        TEXT(VisitorAddress.Longitude),
+        /* If neither source has coordinates, return blank */
+        &quot;&quot;
+    )
+)</formula>
+    <inlineHelpText>Formula field -- Retrieves latitude and longitude values from Location field, if populated, or Address record (auto-geolocation), if not. 
+
+Note: The Location field should be populated manually by users in the event an address is insufficient or incomplete (land plot, parcels, etc.). This will allow users to overwrite auto-geolocation latitude and longitude values in the Lat/Long field</inlineHelpText>
+    <label>Lat/Long</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

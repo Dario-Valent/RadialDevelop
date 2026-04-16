@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Additional_Column_For_SharePoint__c</fullName>
+    <deprecated>false</deprecated>
+    <description>additional column for share point</description>
+    <externalId>false</externalId>
+    <inlineHelpText>additional column for share point</inlineHelpText>
+    <label>Additional Column For SharePoint</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

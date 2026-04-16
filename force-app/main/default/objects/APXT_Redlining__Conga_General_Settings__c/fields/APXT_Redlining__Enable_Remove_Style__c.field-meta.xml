@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Enable_Remove_Style__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>This setting is for enabling the removal of styling from clause text.</description>
+    <inlineHelpText>This setting is for enabling the removal of styling from clause text.</inlineHelpText>
+    <label>Enable Remove Style</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

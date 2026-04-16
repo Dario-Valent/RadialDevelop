@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__App_Details__c</fullName>
+    <deprecated>false</deprecated>
+    <description>App Details</description>
+    <externalId>false</externalId>
+    <inlineHelpText>App Details</inlineHelpText>
+    <label>App Details</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Is_Obligation_not_empty</name>
+        <label>Is Obligation not empty</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Is_Obligation_not_null</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Obligation_Related_to_Case</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Obligation</targetReference>
+            </connector>
+            <label>Is Obligation not null</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>calculateNextDueDate</name>
+        <dataType>Date</dataType>
+        <expression>IF(
+    TEXT({!Get_Obligation_Related_to_Case.VP_Frequency__c}) = &quot;One-Time&quot;,
+    
+    {!Get_Obligation_Related_to_Case.VP_Next_Due_Date__c},
+    
+    IF(
+        TEXT({!Get_Obligation_Related_to_Case.VP_Frequency__c}) = &quot;Monthly&quot;,
+        
+        ADDMONTHS(TODAY(), 1),
+        
+        IF(
+            TEXT({!Get_Obligation_Related_to_Case.VP_Frequency__c}) = &quot;Quarterly&quot;,
+            
+            ADDMONTHS(TODAY(), 4),
+            
+            ADDMONTHS(TODAY(), 12)
+        )
+    )
+)</expression>
+    </formulas>
+    <interviewLabel>Record Trigger: After Update - Case - Obligation Update {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Record Trigger: After Update - Case - Obligation Update</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Obligation_Related_to_Case</name>
+        <label>Get Obligation Related to Case</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Is_Obligation_not_empty</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>VP_Active_Case__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>APXT_Redlining__Managed_Obligation__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Obligation</name>
+        <label>Update Obligation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Obligation_Related_to_Case.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>VP_Active_Case__c</field>
+            <value>
+                <stringValue></stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>VP_Last_Completed_Date__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>VP_Next_Due_Date__c</field>
+            <value>
+                <elementReference>calculateNextDueDate</elementReference>
+            </value>
+        </inputAssignments>
+        <object>APXT_Redlining__Managed_Obligation__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Obligation_Related_to_Case</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Closed</stringValue>
+            </value>
+        </filters>
+        <object>Case</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>caseIds</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

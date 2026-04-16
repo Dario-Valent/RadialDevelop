@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Address_GeoAccuracy__c</fullName>
+    <description>Field to store the accuracy of the geocodes lat/long</description>
+    <externalId>false</externalId>
+    <formula>TEXT( VisitorAddress.GeocodeAccuracy )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Address GeoAccuracy</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

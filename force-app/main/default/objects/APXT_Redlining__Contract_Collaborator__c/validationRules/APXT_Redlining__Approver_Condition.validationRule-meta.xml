@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Approver_Condition</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( APXT_Redlining__Contact__c != null, ISPICKVAL(APXT_Redlining__Type__c, &apos;Approver&apos;) )</errorConditionFormula>
+    <errorMessage>An Approver must be associated with a User, and not a Contact.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>You_Cannot_Closed_for_Open_WO</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+!$Permission.ByPassVR, 
+RecordType.DeveloperName = &quot;VP_Assessment&quot;,
+ISPICKVAL( Status, &quot;Closed&quot;),
+ISPICKVAL( VP_Has_open_closed_work_order__c, &quot;Open&quot; )
+)</errorConditionFormula>
+    <errorMessage>You cannot close case with open work orders.</errorMessage>
+</ValidationRule>

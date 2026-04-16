@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Mandatory_Tags__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>The &quot;Mandatory tags&quot; field governs whether users adding the tags to the uploaded files is made mandate.</description>
+    <inlineHelpText>The &quot;Mandatory tags&quot; field governs whether users adding the tags to the uploaded files is made mandate.</inlineHelpText>
+    <label>Mandatory Tags</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

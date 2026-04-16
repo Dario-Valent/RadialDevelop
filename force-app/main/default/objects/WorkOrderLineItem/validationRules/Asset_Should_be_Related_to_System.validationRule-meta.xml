@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Asset_Should_be_Related_to_System</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(AssetId)),
+    NOT(ISBLANK(WorkOrder.AssetId)),
+    Asset.ParentId &lt;&gt; WorkOrder.AssetId
+)</errorConditionFormula>
+    <errorMessage>The selected Asset must be a child of the Asset associated with the Work Order.</errorMessage>
+</ValidationRule>

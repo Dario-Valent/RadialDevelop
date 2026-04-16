@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__One_Contact_or_User_is_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(AND( APXT_Redlining__Contact__c = null, APXT_Redlining__User__c = null),AND( APXT_Redlining__User__c != null, APXT_Redlining__Contact__c != null))</errorConditionFormula>
+    <errorMessage>A Contract Collaborator must be associated with one Contact or User, but not both.</errorMessage>
+</ValidationRule>

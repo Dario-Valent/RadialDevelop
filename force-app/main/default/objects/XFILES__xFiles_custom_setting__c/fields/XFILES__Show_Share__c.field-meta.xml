@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Show_Share__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Share for Google Drive Component</description>
+    <label>Show Share</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

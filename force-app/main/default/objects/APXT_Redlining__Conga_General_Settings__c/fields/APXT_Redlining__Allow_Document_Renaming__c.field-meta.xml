@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Allow_Document_Renaming__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>This setting allows an opt-in for allowing Word document renaming on negotiation email attachments.</description>
+    <inlineHelpText>This setting allows an opt-in for allowing Word document renaming on negotiation email attachments.</inlineHelpText>
+    <label>Allow Word Document Renaming</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

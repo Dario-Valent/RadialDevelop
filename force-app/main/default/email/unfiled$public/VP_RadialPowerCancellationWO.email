@@ -1,0 +1,98 @@
+<messaging:emailTemplate subject="Work Order Cancellation Notice - {!relatedTo.WorkOrderNumber}" recipientType="Contact" relatedToType="WorkOrder">
+    <messaging:htmlEmailBody >
+        <html>
+        <head>
+            <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+            <style type="text/css">
+                /* Basic, email-safe styling */
+                body, table, td { font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #222; }
+                .container { width: 100%; background: #f5f7fb; padding: 20px 0; }
+                .card { width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #e5e7eb; }
+                .header { padding: 20px 24px; border-bottom: 1px solid #e5e7eb; }
+                .title { font-size: 20px; font-weight: bold; margin: 0; }
+                .muted { color: #6b7280; font-size: 12px; }
+                .section { padding: 16px 24px; }
+                .section-title { font-size: 14px; font-weight: bold; color: #111827; padding-bottom: 8px; border-bottom: 2px solid #e5e7eb; }
+                .pair { padding: 8px 0; }
+                .label { width: 35%; vertical-align: top; color: #374151; font-weight: bold; padding-right: 8px; }
+                .value { width: 65%; vertical-align: top; color: #111827; }
+                .small { font-size: 12px; color: #374151; }
+                .footer { padding: 16px 24px; background: #f9fafb; border-top: 1px solid #e5e7eb; font-size: 12px; color: #6b7280; }
+                .mono { font-family: Consolas, "Courier New", monospace; }
+            </style>
+        </head>
+        <body>
+            <table role="presentation" class="container" cellpadding="0" cellspacing="0" border="0" width="100%">
+                <tr>
+                    <td align="center">
+                        <table role="presentation" class="card" cellpadding="0" cellspacing="0" border="0">
+                            <!-- Header -->
+                            <tr>
+                                <td class="header">
+                                    <table width="100%" cellpadding="0" cellspacing="0">
+                                        <tr>
+                                            <td align="left">
+                                                <img src="{!URLFOR($Resource.RadialLogo)}"
+                                                    alt="Radial Power"
+                                                    style="max-width:180px; height:auto; display:block; margin-bottom:12px;" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <p class="title">Work Order Cancellation Notice – {!relatedTo.WorkOrderNumber}</p>
+                                                <p class="muted">Radial Power, LLC · 1330 Post Oak Blvd. #1175 · Houston, TX 77056</p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Request Overview -->
+                            <tr>
+                                <td class="section">
+                                    <div class="section-title">Request Overview</div>
+                                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                                        <tr class="pair">
+                                            <td class="label">Cancellation Date</td>
+                                            <td class="value">{!MONTH(relatedTo.VP_ServiceCancellationDate__c)}/{!DAY(relatedTo.VP_ServiceCancellationDate__c)}/{!YEAR(relatedTo.VP_ServiceCancellationDate__c)}</td>
+                                        </tr>
+                                        <tr class="pair">
+                                            <td class="label">Provider</td>
+                                            <td class="value">{!relatedTo.VP_ServiceProvider__r.Name}</td>
+                                        </tr>
+                                        <tr class="pair">
+                                            <td class="label">Site Name</td>
+                                            <td class="value">{!relatedTo.Asset.Name} <br/>{!relatedTo.Asset.VP_Asset_Description__c}</td>
+                                        </tr>
+                                        <tr class="pair">
+                                            <td class="label">System Address</td>
+                                            <td class="value">
+                                                {!relatedTo.Asset.VP_Location__r.VisitorAddress.Street}{!IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.City)), ", " & relatedTo.Asset.VP_Location__r.VisitorAddress.City, "")}{!IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.State)), ", " & relatedTo.Asset.VP_Location__r.VisitorAddress.State, "")}{!IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.PostalCode)), IF(NOT(ISBLANK(relatedTo.Asset.VP_Location__r.VisitorAddress.State)), " " & relatedTo.Asset.VP_Location__r.VisitorAddress.PostalCode, " " & relatedTo.Asset.VP_Location__r.VisitorAddress.PostalCode), "")}     
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Next Steps / Contact -->
+                            <tr>
+                                <td class="section">
+                                    <div class="section-title"></div>
+                                    <p style="margin:0 0 12px 0;">
+                                        We would like to inform you that Work Order - {!relatedTo.WorkOrderNumber} requested on {!MONTH(relatedTo.VP_ServiceAssignedDate__c)}/{!DAY(relatedTo.VP_ServiceAssignedDate__c)}/{!YEAR(relatedTo.VP_ServiceAssignedDate__c)} has been cancelled.
+                                    <br/>No further work should be carried out in relation to the service request. If you have already begun work, please discontinue immediately. 
+                                    </p>
+                                    <p style="margin:0;">
+                                        Please contact Radial O&amp;M Team for all questions and support at
+                                        <a href="mailto:service@radialpower.com">service@radialpower.com</a>.
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </body>
+        </html>
+    </messaging:htmlEmailBody>
+</messaging:emailTemplate>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Change_Status_of_Closed_Case</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR,
+    $RecordType.DeveloperName = &quot;VP_Asset_Management&quot;,
+    ISCHANGED(Status),
+
+    OR(
+        ISPICKVAL(PRIORVALUE(Status), &quot;Closed&quot;),
+        ISPICKVAL(PRIORVALUE(Status), &quot;Cancelled&quot;),
+        ISPICKVAL(PRIORVALUE(Status), &quot;Void&quot;)
+    ),
+
+    TEXT(Status) &lt;&gt; TEXT(PRIORVALUE(Status))
+)</errorConditionFormula>
+    <errorMessage>You cannot change status of a Closed Case</errorMessage>
+</ValidationRule>

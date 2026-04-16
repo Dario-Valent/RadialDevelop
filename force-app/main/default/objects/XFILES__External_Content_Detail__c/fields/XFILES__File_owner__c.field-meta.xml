@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__File_owner__c</fullName>
+    <deprecated>false</deprecated>
+    <description>File owner</description>
+    <externalId>false</externalId>
+    <inlineHelpText>File owner</inlineHelpText>
+    <label>File owner</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

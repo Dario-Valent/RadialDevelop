@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__View_Approval_Items</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>View Approval Items</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>/apex/APXT_Redlining__Contracts?sfdctabname=#/UI/Contract/{!APXT_Redlining__Approval_Request__c.APXT_Redlining__Contract_AgreementId__c}/ApprovalRequest/{!APXT_Redlining__Approval_Request__c.Id}</url>
+</WebLink>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Generate_Document</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Generate Document</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>{!URLFOR(&quot;/apex/apxt_redlining__generateDocument&quot;, null, [id=APXT_Redlining__Contract_Agreement__c.Id, templateId=APXT_Redlining__Contract_Agreement__c.APXT_Redlining__TemplateId__c, outputFormat=TEXT(APXT_Redlining__Contract_Agreement__c.APXT_Redlining__OCC_Document_Output_Format__c), path=&quot;SendForMergeService&quot;])}</url>
+</WebLink>

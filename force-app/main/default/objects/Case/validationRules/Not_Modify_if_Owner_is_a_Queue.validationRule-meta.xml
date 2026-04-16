@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Not_Modify_if_Owner_is_a_Queue</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR, 
+    OR(
+       $RecordType.DeveloperName = &quot;VP_Assessment&quot;,
+       $RecordType.DeveloperName = &quot;VP_Asset_Management&quot;
+    ),
+
+    ISPICKVAL(Status, &quot;In Progress&quot;),
+    ISCHANGED(Status),
+
+    LEFT( OwnerId , 3 ) = &quot;00G&quot;
+)</errorConditionFormula>
+    <errorMessage>This Case cannot be set to In Progress while it is assigned to a queue. Assign it to a user to continue.</errorMessage>
+</ValidationRule>

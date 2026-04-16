@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Cancel_if_Closed_WO</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR,
+    RecordType.DeveloperName = &quot;VP_Assessment&quot;,
+    ISPICKVAL(VP_CaseResult__c, &quot;Cancelled&quot;),
+    NOT(
+        OR(
+            ISPICKVAL(VP_Has_open_closed_work_order__c, &quot;Cancelled&quot;),
+            ISPICKVAL(VP_Has_open_closed_work_order__c, &quot;Closed&quot;)
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>You cannot set Case Result to Cancelled if there are open Work Order/s</errorMessage>
+</ValidationRule>

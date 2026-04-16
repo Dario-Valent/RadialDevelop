@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>System_Assets</fullName>
+    <columns>ASSET.NAME</columns>
+    <columns>VP_Asset_Description__c</columns>
+    <columns>ASSET.STATUS</columns>
+    <columns>VP_COD__c</columns>
+    <columns>VP_Product_Name__c</columns>
+    <columns>VP_Financial_Product__c</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>VP_Location__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ASSET.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Asset.VP_System_Asset</value>
+    </filters>
+    <label>System Assets</label>
+</ListView>

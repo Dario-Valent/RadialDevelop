@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__TargetObjectName__c</fullName>
+    <defaultValue>&quot;SBQQ__Quote__c&quot;</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Object API name documents of this type will be attached to</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Object API name documents of this type will be attached to</inlineHelpText>
+    <label>Target Object Name</label>
+    <length>255</length>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

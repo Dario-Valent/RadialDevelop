@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_WorkOrders</fullName>
+    <columns>Name</columns>
+    <columns>Subject</columns>
+    <columns>Status</columns>
+    <columns>VP_ServiceProvider__c</columns>
+    <columns>StartDate</columns>
+    <columns>EndDate</columns>
+    <columns>Case</columns>
+    <columns>Asset</columns>
+    <columns>VP_Asset_Description__c</columns>
+    <columns>Account</columns>
+    <filterScope>Mine</filterScope>
+    <label>My Work Orders</label>
+</ListView>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_EffectiveDates_ByStatus</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    $RecordType.DeveloperName = &quot;VP_Child_Asset&quot;,
+    OR(
+        AND(
+            ISPICKVAL(Status, &quot;Void&quot;),
+            ISBLANK(UsageEndDate)
+        ),
+
+        AND(
+            ISPICKVAL(Status, &quot;Retired&quot;),
+            OR(
+                ISBLANK(InstallDate),
+                ISBLANK(UsageEndDate)
+            )
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>For Void, Effective End Date is required. For Retired, Effective Start Date and Effective End Date are required.</errorMessage>
+</ValidationRule>

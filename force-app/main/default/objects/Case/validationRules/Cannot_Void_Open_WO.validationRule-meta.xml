@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Void_Open_WO</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    !$Permission.ByPassVR,
+    RecordType.DeveloperName = &quot;VP_Assessment&quot;,
+    ISPICKVAL( VP_CaseResult__c, &quot;Void&quot;),
+    NOT(ISPICKVAL( VP_Has_open_closed_work_order__c, &quot;Cancelled&quot; ))
+)</errorConditionFormula>
+    <errorMessage>You cannot void a case with open or closed Work Orders</errorMessage>
+</ValidationRule>

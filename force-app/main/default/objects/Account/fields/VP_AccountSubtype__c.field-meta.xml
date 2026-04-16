@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_AccountSubtype__c</fullName>
+    <label>Subtype</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Type</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aggregator</fullName>
+                <default>false</default>
+                <label>Aggregator</label>
+            </value>
+            <value>
+                <fullName>Cleaning</fullName>
+                <default>false</default>
+                <label>Cleaning</label>
+            </value>
+            <value>
+                <fullName>Cleaning  Service</fullName>
+                <default>false</default>
+                <label>Cleaning  Service</label>
+            </value>
+            <value>
+                <fullName>Energy Market Authority</fullName>
+                <default>false</default>
+                <label>Energy Market Authority</label>
+            </value>
+            <value>
+                <fullName>Engineering</fullName>
+                <default>false</default>
+                <label>Engineering</label>
+            </value>
+            <value>
+                <fullName>EPC  - Full service</fullName>
+                <default>false</default>
+                <label>EPC  - Full service</label>
+            </value>
+            <value>
+                <fullName>Filing Agency</fullName>
+                <default>false</default>
+                <label>Filing Agency</label>
+            </value>
+            <value>
+                <fullName>Independent Contractor</fullName>
+                <default>false</default>
+                <label>Independent Contractor</label>
+            </value>
+            <value>
+                <fullName>Installation</fullName>
+                <default>false</default>
+                <label>Installation</label>
+            </value>
+            <value>
+                <fullName>Landscape</fullName>
+                <default>false</default>
+                <label>Landscape</label>
+            </value>
+            <value>
+                <fullName>Landscape Service</fullName>
+                <default>false</default>
+                <label>Landscape Service</label>
+            </value>
+            <value>
+                <fullName>Legal</fullName>
+                <default>false</default>
+                <label>Legal</label>
+            </value>
+            <value>
+                <fullName>Manufacturer</fullName>
+                <default>false</default>
+                <label>Manufacturer</label>
+            </value>
+            <value>
+                <fullName>O&amp;M</fullName>
+                <default>false</default>
+                <label>O&amp;M</label>
+            </value>
+            <value>
+                <fullName>O&amp;M  Service</fullName>
+                <default>false</default>
+                <label>O&amp;M  Service</label>
+            </value>
+            <value>
+                <fullName>Ownership Entity</fullName>
+                <default>false</default>
+                <label>Ownership Entity</label>
+            </value>
+            <value>
+                <fullName>Project Entity</fullName>
+                <default>false</default>
+                <label>Project Entity</label>
+            </value>
+            <value>
+                <fullName>Reporting Agency</fullName>
+                <default>false</default>
+                <label>Reporting Agency</label>
+            </value>
+            <value>
+                <fullName>Surveyor</fullName>
+                <default>false</default>
+                <label>Surveyor</label>
+            </value>
+            <value>
+                <fullName>Tax Equity Entity</fullName>
+                <default>false</default>
+                <label>Tax Equity Entity</label>
+            </value>
+            <value>
+                <fullName>Customer Entity</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Customer Entity</label>
+            </value>
+            <value>
+                <fullName>Landowner</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Landowner</label>
+            </value>
+            <value>
+                <fullName>Offtaker</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Offtaker</label>
+            </value>
+            <value>
+                <fullName>Utility</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Utility</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Legal</controllingFieldValue>
+            <valueName>Ownership Entity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legal</controllingFieldValue>
+            <valueName>Project Entity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legal</controllingFieldValue>
+            <valueName>Tax Equity Entity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Aggregator</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Cleaning  Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Energy Market Authority</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Engineering</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>EPC  - Full service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Filing Agency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Independent Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Installation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Landscape Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Manufacturer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>O&amp;M  Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Reporting Agency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vendor</controllingFieldValue>
+            <valueName>Surveyor</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

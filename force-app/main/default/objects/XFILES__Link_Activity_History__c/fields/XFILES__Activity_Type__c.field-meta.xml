@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Activity_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Activity Type</description>
+    <inlineHelpText>Activity Type</inlineHelpText>
+    <label>Activity Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Upload</fullName>
+                <default>true</default>
+                <label>Upload</label>
+            </value>
+            <value>
+                <fullName>Export</fullName>
+                <default>false</default>
+                <label>Export</label>
+            </value>
+            <value>
+                <fullName>Import</fullName>
+                <default>false</default>
+                <label>Import</label>
+            </value>
+            <value>
+                <fullName>Inbound Email Attachment</fullName>
+                <default>false</default>
+                <label>Inbound Email Attachment</label>
+            </value>
+            <value>
+                <fullName>Outbound Email Attachment</fullName>
+                <default>false</default>
+                <label>Outbound Email Attachment</label>
+            </value>
+            <value>
+                <fullName>View/Download</fullName>
+                <default>false</default>
+                <label>View/Download</label>
+            </value>
+            <value>
+                <fullName>Delete</fullName>
+                <default>false</default>
+                <label>Delete</label>
+            </value>
+            <value>
+                <fullName>Link</fullName>
+                <default>false</default>
+                <label>Link</label>
+            </value>
+            <value>
+                <fullName>Unlink</fullName>
+                <default>false</default>
+                <label>Unlink</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Share</fullName>
+                <default>false</default>
+                <label>Share</label>
+            </value>
+            <value>
+                <fullName>Preview</fullName>
+                <default>false</default>
+                <label>Preview</label>
+            </value>
+            <value>
+                <fullName>Download</fullName>
+                <default>false</default>
+                <label>Download</label>
+            </value>
+            <value>
+                <fullName>Linked as Attachment</fullName>
+                <default>false</default>
+                <label>Linked as Attachment</label>
+            </value>
+            <value>
+                <fullName>Linked as Feed</fullName>
+                <default>false</default>
+                <label>Linked as Feed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Contract_Agreement_Family_Root__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>Root Contract Agreement, with respect to the Contract Agreement family.</description>
+    <inlineHelpText>Root Contract Agreement, with respect to the Contract Agreement family.</inlineHelpText>
+    <label>Root Contract Agreement</label>
+    <referenceTo>APXT_Redlining__Contract_Agreement__c</referenceTo>
+    <relationshipLabel>Root Child Contract Agreements</relationshipLabel>
+    <relationshipName>Root_Child_Contract_Agreements</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

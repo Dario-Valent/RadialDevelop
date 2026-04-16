@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_Warranty_End_Date__c</fullName>
+    <formula>IF(
+    OR(
+        ISPICKVAL(Status, &quot;Original&quot;),
+        ISPICKVAL(Status, &quot;Replacement&quot;)
+    ),
+    IF(
+        AND(
+            NOT(ISBLANK(VP_Warranty_Start_Date__c)),
+            NOT(ISBLANK(Product2.VP_Warranty_Duration__c))
+        ),
+        DATE(
+            YEAR(VP_Warranty_Start_Date__c) + Product2.VP_Warranty_Duration__c,
+            MONTH(VP_Warranty_Start_Date__c),
+            DAY(VP_Warranty_Start_Date__c)
+        ) - 1,
+        NULL
+    ),
+    IF(
+        OR(
+            ISPICKVAL(Status, &quot;Void&quot;),
+            ISPICKVAL(Status, &quot;Retired&quot;)
+        ),
+        UsageEndDate,
+        NULL
+    )
+)</formula>
+    <label>Warranty End Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

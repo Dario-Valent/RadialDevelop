@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__Site_Id__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Site Id</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Site Id</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

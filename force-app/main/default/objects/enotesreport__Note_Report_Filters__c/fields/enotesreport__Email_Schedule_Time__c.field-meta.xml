@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>enotesreport__Email_Schedule_Time__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The start date/time of when the email schedule job runs.</description>
+    <label>Email Schedule Time</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

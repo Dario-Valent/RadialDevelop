@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VP_SubType__c</fullName>
+    <label>Sub-Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Type</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Panel Cleaning</fullName>
+                <default>false</default>
+                <label>Panel Cleaning</label>
+            </value>
+            <value>
+                <fullName>Service Request</fullName>
+                <default>false</default>
+                <label>Service Request</label>
+            </value>
+            <value>
+                <fullName>Component Replacement</fullName>
+                <default>false</default>
+                <label>Component Replacement</label>
+            </value>
+            <value>
+                <fullName>Preventative Maintenance</fullName>
+                <default>false</default>
+                <label>Preventative Maintenance</label>
+            </value>
+            <value>
+                <fullName>Corrective Maintenance</fullName>
+                <default>false</default>
+                <label>Corrective Maintenance</label>
+            </value>
+            <value>
+                <fullName>Aerial Thermography</fullName>
+                <default>false</default>
+                <label>Aerial Thermography</label>
+            </value>
+            <value>
+                <fullName>Vegetation Management</fullName>
+                <default>false</default>
+                <label>Vegetation Management</label>
+            </value>
+            <value>
+                <fullName>Service Assessment</fullName>
+                <default>false</default>
+                <label>Service Assessment</label>
+            </value>
+            <value>
+                <fullName>SREC Registration</fullName>
+                <default>false</default>
+                <label>SREC Registration</label>
+            </value>
+            <value>
+                <fullName>EIA 860 Annual Report</fullName>
+                <default>false</default>
+                <label>EIA 860 Annual Report</label>
+            </value>
+            <value>
+                <fullName>PTO Handoff</fullName>
+                <default>false</default>
+                <label>PTO Handoff</label>
+            </value>
+            <value>
+                <fullName>UCC Renewal</fullName>
+                <default>false</default>
+                <label>UCC Renewal</label>
+            </value>
+            <value>
+                <fullName>Annual Lease True-Up</fullName>
+                <default>false</default>
+                <label>Annual Lease True-Up</label>
+            </value>
+            <value>
+                <fullName>Annual ESG Report</fullName>
+                <default>false</default>
+                <label>Annual ESG Report</label>
+            </value>
+            <value>
+                <fullName>Lease Renewal</fullName>
+                <default>false</default>
+                <label>Lease Renewal</label>
+            </value>
+            <value>
+                <fullName>Property Tax Renewal</fullName>
+                <default>false</default>
+                <label>Property Tax Renewal</label>
+            </value>
+            <value>
+                <fullName>Decommissioning Bond Renewal</fullName>
+                <default>false</default>
+                <label>Decommissioning Bond Renewal</label>
+            </value>
+            <value>
+                <fullName>Termination</fullName>
+                <default>false</default>
+                <label>Termination</label>
+            </value>
+            <value>
+                <fullName>EIA Ownership Change Notice</fullName>
+                <default>false</default>
+                <label>EIA Ownership Change Notice</label>
+            </value>
+            <value>
+                <fullName>Community Solar Issue</fullName>
+                <default>false</default>
+                <label>Community Solar Issue</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Panel Cleaning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Service Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Component Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Preventative Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Corrective Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Aerial Thermography</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Vegetation Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maintenance</controllingFieldValue>
+            <valueName>Service Assessment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>SREC Registration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>EIA 860 Annual Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>PTO Handoff</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>UCC Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Annual Lease True-Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Annual ESG Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Lease Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Property Tax Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Decommissioning Bond Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Termination</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>EIA Ownership Change Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Management</controllingFieldValue>
+            <valueName>Community Solar Issue</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

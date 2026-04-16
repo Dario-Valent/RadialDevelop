@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APXT_Redlining__Term_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Term Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Perpetual</fullName>
+                <default>false</default>
+                <label>Perpetual</label>
+            </value>
+            <value>
+                <fullName>Fixed - Auto Inactivate</fullName>
+                <default>false</default>
+                <label>Fixed - Auto Inactivate</label>
+            </value>
+            <value>
+                <fullName>Fixed - Manual Inactivate</fullName>
+                <default>false</default>
+                <label>Fixed - Manual Inactivate</label>
+            </value>
+            <value>
+                <fullName>Auto Renewal - Auto Advance</fullName>
+                <default>false</default>
+                <label>Auto Renewal - Auto Advance</label>
+            </value>
+            <value>
+                <fullName>Auto Renewal - Manual Advance</fullName>
+                <default>false</default>
+                <label>Auto Renewal - Manual Advance</label>
+            </value>
+            <value>
+                <fullName>Coterminous</fullName>
+                <default>false</default>
+                <label>Coterminous</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

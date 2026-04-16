@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XFILES__File_Content_URL__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This field is used to store file content URL of Google Drive.</description>
+    <inlineHelpText>This field is used to store file content URL of Google Drive.</inlineHelpText>
+    <label>File Content URL</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>
